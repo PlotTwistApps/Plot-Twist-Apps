@@ -1,2 +1,2 @@
-# Plot-Twist-Apps
-PlotTwistApps for all your friends to join 
+# Plot-Twist-App
+The PLOT TWIST Social App
